@@ -1,0 +1,4 @@
+*.o
+myos.bin
+myos.iso
+iso/boot/myos.bin
